@@ -17,5 +17,5 @@ It includes category-based browsing, search functionality, and a clean user inte
 
 | Home Page | Search Results |
 |-----------|----------------|
-| ![Home](screenshots/home) | ![Search](screenshots/search) |
+| ![Home](screenshots/home.png) | ![Search](screenshots/search.png) |
 
